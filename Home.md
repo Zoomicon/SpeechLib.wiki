@@ -21,7 +21,7 @@ https://github.com/Zoomicon/SpeechLib
 The latest version has been preset to use the Windows Speech API instead of Microsoft Speech one. There is a conditional compilation switch in the source code that you can define or comment out to toggle this.
 
 You can check out the following projects to see how a dictionary can be built. The first one shows how you can do it both declaratively (SGML) and via code:
-- SpeechTurtle (http://github.com/zoomicon/speechturtle)
+- SpeechTurtle (http://github.com/zoomicon/SpeechTurtle)
 - Hotspotizer (my fork at http://github.com/birbilis/hotspotizer)
 - TrackingCam (http://github.com/zoomicon/TrackingCam)
 
